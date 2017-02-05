@@ -5,20 +5,20 @@
 2. Проектирование информационного интерфейса
 3. Проектирование программного интерфейса
 
-Все индивидуальные задачи должны регистрироваться в [баг-трекере](https://github.com/stankin/oop/issues/1):
+Все индивидуальные задачи должны регистрироваться в [баг-трекере](https://github.com/stankin/oop/issues/1).
 
-Конечной целью каждого студента является разработка собственного одностраничного приложение (SPA, single page application), в качестве примеров можно взять следующие:
-[Простая графическая игра](http://www.w3schools.com/graphics/game_intro.asp)
-[Задача на метод Монте-Карло](http://paul-ru.1gb.ru/iot/gauss/)
-[Задача на теорию погрешностей](http://paul-ru.1gb.ru/iot/gauss/2.html)
+Конечной целью каждого студента является разработка собственного одностраничного приложение (SPA, single page application), в качестве примеров можно взять следующие:<br>
+[Простая графическая игра](http://www.w3schools.com/graphics/game_intro.asp)<br>
+[Простая задача на метод Монте-Карло](http://paul-ru.1gb.ru/iot/gauss/)<br>
+[Тривиальная задача на теорию погрешностей](http://paul-ru.1gb.ru/iot/gauss/2.html)<br>
 
 Для проектирования с помощью UML рекомендуется использовать следующие веб-ресурсы:
-https://www.draw.io/
-http://plantuml.com/
+https://www.draw.io/<br>
+http://plantuml.com/<br>
 
 Для написания кода веб-приложения рекомендуется использовать:
-http://www.w3schools.com/html/html_intro.asp - справочник, примеры, тесты
-https://notepad-plus-plus.org/
+http://www.w3schools.com/html/html_intro.asp - справочник, примеры, тесты<br>
+https://notepad-plus-plus.org/<br>
 
-Домашняя страница лабораторных работ по курсу ООПиП:
+## Домашняя страница лабораторных работ по курсу ООПиП:
 http://paul-ru.1gb.ru/stankin/oop/

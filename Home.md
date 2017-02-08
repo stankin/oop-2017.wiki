@@ -11,8 +11,8 @@
 
 Конечной целью каждого студента является разработка собственного одностраничного приложение (SPA, single page application), в качестве примеров можно взять следующие:<br>
 [Простая графическая игра](http://www.w3schools.com/graphics/game_intro.asp)<br>
-[Простая задача на метод Монте-Карло](http://paul-ru.1gb.ru/iot/gauss/)<br>
-[Тривиальная задача на теорию погрешностей](http://paul-ru.1gb.ru/iot/gauss/2.html)<br>
+[Простая задача на метод Монте-Карло](http://paul.1gb.ru/iot/gauss/)<br>
+[Тривиальная задача на теорию погрешностей](http://paul.1gb.ru/iot/gauss/2.html)<br>
 
 Для проектирования с помощью UML рекомендуется использовать следующие веб-ресурсы:
 https://www.draw.io/<br>
@@ -23,4 +23,4 @@ http://www.w3schools.com/html/html_intro.asp - справочник, приме�
 https://notepad-plus-plus.org/<br>
 
 ## Домашняя страница лабораторных работ по курсу ООПиП:
-http://paul-ru.1gb.ru/stankin/oop/
+http://paul.1gb.ru/stankin/oop/

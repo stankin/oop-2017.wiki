@@ -10,6 +10,7 @@
 Все индивидуальные задачи должны регистрироваться в [баг-трекере](https://github.com/stankin/oop/issues/1)
 
 Конечной целью каждого студента является разработка собственного одностраничного приложение (SPA, single page application), в качестве примеров можно взять следующие:<br>
+[Простые часы](http://www.w3schools.com/graphics/canvas_clock_start.asp)<br>
 [Простая графическая игра](http://www.w3schools.com/graphics/game_intro.asp)<br>
 [Простая задача на метод Монте-Карло](http://paul.1gb.ru/iot/gauss/)<br>
 [Тривиальная задача на теорию погрешностей](http://paul.1gb.ru/iot/gauss/2.html)<br>

@@ -1,1 +1,5 @@
-Здесь будет описание
+Здесь будет описание State Diagram
+
+<http://www.uml-diagrams.org/state-machine-diagrams.html>
+
+<http://www.intuit.ru/studies/courses/1007/229/lecture/5954?page=4>

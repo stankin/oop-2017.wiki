@@ -1,3 +1,6 @@
+Разработчики: 
+* Дирша Алеся (ИДБ 13-14)
+
 Здесь будет описание State Diagram
 
 <http://www.uml-diagrams.org/state-machine-diagrams.html>

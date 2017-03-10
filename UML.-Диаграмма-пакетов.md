@@ -1,4 +1,3 @@
-### Это уже занято foldlord
-Здесь будет диаграмма пакетов uml
-
-<http://www.uml-diagrams.org/package-diagrams.html>
+### Ларионов Дмитрий (ИДБ-13-14) ###
+### Диаграмма вариантов использования:
+![use case diagram (Larionov D.) IDB-13-14](https://github.com/stankin/oop/blob/master/sandbox/idb-13-14/FoldLord/Modul_1/image/use%20case%20diagram%20(Larionov%20d.).png)

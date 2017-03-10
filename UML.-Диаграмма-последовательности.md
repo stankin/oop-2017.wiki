@@ -45,4 +45,4 @@ _Легенда обозначений на диаграмме_:
 
 ***
 
-![UML-diagram](https://raw.githubusercontent.com/stankin/oop/master/sandbox/idb-13-12/anisimov/uml.svg)
+![UML-diagram](https://cdn.rawgit.com/stankin/oop/master/sandbox/idb-13-12/anisimov/uml.svg)

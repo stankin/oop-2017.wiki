@@ -17,7 +17,7 @@ body {
 }
 
 ## Диаграмма классов 
-![Диаграмма классов]()
+![Диаграмма классов](http://paul.1gb.ru/stankin/oop/sandbox/idb-13-13/Bartel/Untitled%20Diagram%20(1).png)
 
 ## Пример
     <!DOCTYPE HTML>

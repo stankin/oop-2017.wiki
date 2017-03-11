@@ -34,7 +34,7 @@
 Указывает MIME-тип документа, на который ведёт ссылка.
 
 ## Диаграмма классов 
-![Диаграмма классов](oop/sandbox/idb-13-13/leontev/Untitled Diagram.png)
+![Диаграмма классов](http://paul.1gb.ru/stankin/oop/sandbox/idb-13-13/leontev/Untitled%20Diagram.png)
 
 ## Пример
     <!DOCTYPE HTML>

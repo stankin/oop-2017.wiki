@@ -65,3 +65,7 @@ META-теги — это необязательные атрибуты, разм
 Пример:
 
        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+### Диаграмма классов
+
+![Диаграмма класса meta](http://imgur.com/a/qtFy5)

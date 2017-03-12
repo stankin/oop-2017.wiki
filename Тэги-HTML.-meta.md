@@ -60,17 +60,8 @@ META-теги — это необязательные атрибуты, разм
        <meta http-equiv="refresh" content="15;url=httр://www.google.com">
 
 ### content
-Устанавливает значение атрибута, заданного с помощью name или http-equiv.
+Устанавливает значение атрибута, заданного с помощью name или http-equiv. Атрибут content может содержать более одного значения, в этом случае они разделяются запятыми или точкой с запятой.
 
-# Пример использования
-       <html> 
-       <head> 
-       <title>Тег META</title> 
-       <meta charset="utf-8"> 
-       <meta name="GENERATOR" content="Microsoft FrontPage 4.0"> 
-       <meta name="ProgId" content="FrontPage.Editor.Document"> 
-       </head> 
-       <body> 
-       <p>...</p> 
-       </body> 
-       </html>
+Пример:
+
+       <meta http-equiv="Content-Type" content="text/html; charset=utf-8">

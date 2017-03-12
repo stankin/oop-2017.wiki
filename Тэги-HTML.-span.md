@@ -33,6 +33,5 @@ _Обязателен._
 	</style>
 	<p>My mother has <span class="blue">light blue</span> eyes.</p>
 ![Example](http://i.imgur.com/7OcVzO0.png)
-
 ## Диаграмма классов
-![Диаграмма классов](http://i.imgur.com/oXoAdzU.png)
+![Диаграмма классов](http://i.imgur.com/QVsTxYQ.png)

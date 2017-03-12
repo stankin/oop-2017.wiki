@@ -32,4 +32,4 @@ _Обязателен._
 	.blue {color: #FFF000;}
 	</style>
 	<p>My mother has <span class="blue">light blue</span> eyes.</p>
-!(http://i.imgur.com/7OcVzO0.png)
+![Example](http://i.imgur.com/7OcVzO0.png)

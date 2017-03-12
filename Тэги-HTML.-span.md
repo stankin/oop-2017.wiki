@@ -29,7 +29,7 @@ _Обязателен._
 
 ## Пример  
 	<style>  
-	.blue {color: #FFF000;}
+	.blue {color: #007AFF;}
 	</style>
 	<p>My mother has <span class="blue">light blue</span> eyes.</p>
 ![Example](http://i.imgur.com/7OcVzO0.png)

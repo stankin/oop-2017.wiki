@@ -15,3 +15,15 @@ META-теги — это необязательные атрибуты, разм
 ### content
 Устанавливает значение атрибута, заданного с помощью name или http-equiv.
 
+## Пример
+       <html> 
+       <head> 
+       <title>Тег META</title> 
+       <meta charset="utf-8"> 
+       <meta name="GENERATOR" content="Microsoft FrontPage 4.0"> 
+       <meta name="ProgId" content="FrontPage.Editor.Document"> 
+       </head> 
+       <body> 
+       <p>...</p> 
+       </body> 
+       </html>

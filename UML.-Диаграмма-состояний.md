@@ -22,3 +22,8 @@
 ***
 
 ![](http://savepic.net/9059803.png)
+
+
+**Диаграмма состояний (Князев Кирилл)**
+
+![](https://lh5.googleusercontent.com/QMyu80LSldQduVNXPKSgkf221CSTU1SrBwbdMd3HjLfw60YzSYzo05bq1TcfqLQeo8l7SdRqWF37BJI=w1366-h613)

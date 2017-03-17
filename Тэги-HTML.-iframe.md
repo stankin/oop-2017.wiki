@@ -58,7 +58,7 @@
 
 # Пример
 
-<p><a href="http://paul.1gb.ru/stankin/oop/sandbox/idb-13-12/iframe.html">Пример использования iframe</a></p>
+<p><a href="http://paul.1gb.ru/stankin/oop/sandbox/idb-13-12/Pomazov/iframe.html">Пример использования iframe</a></p>
 
 
 

@@ -43,7 +43,7 @@ HTML таблицы упорядочивают и выводят на экран
 <br>
 **Закрывающий тэг является обязательным.**
 # Диаграмма классов
-мда
+![](https://pp.userapi.com/c836736/v836736715/2cc6b/kzijnje26JM.jpg)
 # Пример
     <table border="4" cellspacing="8" bordercolor="lightblue">
        <caption>Таблица умножения от 1 до 4</caption>

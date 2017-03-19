@@ -26,4 +26,4 @@
 
 **Диаграмма состояний (Князев Кирилл)**
 
-![](https://lh5.googleusercontent.com/QMyu80LSldQduVNXPKSgkf221CSTU1SrBwbdMd3HjLfw60YzSYzo05bq1TcfqLQeo8l7SdRqWF37BJI=w1366-h613)
+![](http://images.vfl.ru/ii/1489932155/633d37d2/16518656.png)

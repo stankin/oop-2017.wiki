@@ -16,6 +16,7 @@
 Основной задачей каждого студента является разработка собственного одностраничного приложение (SPA, single page application), в качестве примеров можно взять следующие:<br>
 [Простые часы](http://www.w3schools.com/graphics/canvas_clock_start.asp)<br>
 [Простая графическая игра](http://www.w3schools.com/graphics/game_intro.asp)<br>
+[Простые геометрические преобразования](https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-3d-shapes/a/rotating-3d-shapes)<br>
 [Простая задача на метод Монте-Карло](http://paul.1gb.ru/iot/gauss/)<br>
 [Тривиальная задача на теорию погрешностей](http://paul.1gb.ru/iot/gauss/2.html)<br>
 

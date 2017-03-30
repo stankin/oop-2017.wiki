@@ -30,3 +30,6 @@ https://notepad-plus-plus.org/<br>
 
 ## Домашняя страница лабораторных работ по курсу ООПиП:
 http://paul.1gb.ru/stankin/oop/
+
+## Дополнительные материалы
+[Практикум](https://yadi.sk/i/lfQzYDJkjnAKq)

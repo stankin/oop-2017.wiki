@@ -18,8 +18,10 @@
 3. Программист БД создает базу данных.
 4. Программист интерфейса создает интерфейс.
 5. Аналитик совмещает БД и интерфейс.
-<br>**Пример диаграммы:** <br>
+<br>**Пример диаграммы use case:** <br>
 ![](http://paul.1gb.ru/stankin/oop/sandbox/idb-13-13/Guts/11111111.jpg)
+<br>**Пример диаграммы деятельности с параллелизмом:** <br>
+![](http://paul.1gb.ru/stankin/oop/sandbox/idb-13-13/Guts/dd.jpg)
 
 
 <http://www.uml-diagrams.org/activity-diagrams.html>

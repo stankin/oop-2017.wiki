@@ -60,6 +60,8 @@
 `<iframe>...</iframe>`
 <br> **Закрывающий тэг обязателен!**
 
+# Диаграмма классов
+![Диаграмма классов](http://paul.1gb.ru/stankin/oop/sandbox/idb-13-12/Pomazov/uml.jpg)
 # Пример
 
 <p><a href="http://paul.1gb.ru/stankin/oop/sandbox/idb-13-12/Pomazov/iframe.html">Пример использования iframe</a></p>

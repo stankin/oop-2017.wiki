@@ -43,7 +43,9 @@
 
 ![Фрагмент диаграммы компонентов с отношениями зависимости и реализации](http://www.intuit.ru/EDI/25_12_15_1/1450995683-14467/tutorial/92/objects/12/files/12-4.gif)
 ***
-
+Пример использования диаграммы компонентов:
+![](https://github.com/thebloodarrow/oop/blob/master/sandbox/idb-13-12/Untitled%20Diagram.png?raw=true)
+***
 Дополнительная информация:  
 1.<http://www.uml-diagrams.org/component-diagrams.html>  
 2.[НОУ ИНТУИТ. Лекция 12: Элементы графической нотации диаграммы компонентов.](http://www.intuit.ru/studies/courses/32/32/lecture/1022?page=1)  

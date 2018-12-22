@@ -31,7 +31,7 @@ http://www.w3schools.com/html/html_intro.asp - справочник, приме�
 https://notepad-plus-plus.org/<br>
 
 ## Домашняя страница лабораторных работ по курсу ООПиП:
-http://paul.1gb.ru/stankin/oop/
+https://stankin.github.io/oop-2017/sandbox/
 
 ## Дополнительные материалы
 [Управление требованиями - практикум](https://yadi.sk/i/lfQzYDJkjnAKq)<br>
